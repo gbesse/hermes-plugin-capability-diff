@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Comparer deux inventaires d’outils exportés depuis Hermes', 'en': 'Compare two tool inventories exported from Hermes', 'es': 'Comparar dos inventarios de herramientas exportados desde Hermes'}

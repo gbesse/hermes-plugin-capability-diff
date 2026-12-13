@@ -1,0 +1,18 @@
+{
+  "previous": [
+    {
+      "tool": "status",
+      "plugin": "a"
+    }
+  ],
+  "current": [
+    {
+      "tool": "status",
+      "plugin": "b"
+    },
+    {
+      "tool": "diagnostic",
+      "plugin": "b"
+    }
+  ]
+}

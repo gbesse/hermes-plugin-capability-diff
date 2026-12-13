@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-plugin-capability-diff"
+version = "0.1.0a1"
+description = "FR: Comparer deux inventaires d’outils exportés depuis Hermes | EN: Compare two tool inventories exported from Hermes | ES: Comparar dos inventarios de herramientas exportados desde Hermes"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+hermes-plugin-capability-diff = "hermes_plugin_capability_diff.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["hermes_plugin_capability_diff*"]
